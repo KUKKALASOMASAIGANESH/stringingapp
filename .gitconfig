@@ -1,0 +1,10 @@
+[core]
+	editor = \"C:/Program Files (x86)/GitExtensions/GitExtensions.exe\" fileeditor
+[user]
+	name = Administrator
+	email = Administrator@SW037
+[safe]
+	directory = //sw039/git_repo/Wingz_22052025~
+	directory = //sw039/git_repo/Wingz_22052025
+[credential "http://navigator:3000"]
+	provider = generic
